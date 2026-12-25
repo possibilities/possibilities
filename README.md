@@ -1,12 +1,9 @@
-I'm Mike, a product engineer in Portland, Maine. I've been building for the web for 17 years, mostly the parts people see and the APIs behind them.
+<img src="hero.svg" width="100%" alt="A declassified dossier with most of the text blacked out. Still readable: 527 private repos, 2,337,481 lines of code.">
 
-Lately I work with AI agents. I use them for research and for code, and I check what they bring back. Those repos are private, so there isn't much of it here.
+All of my repos are private now. That's **527** of them and about **2.3 million lines of code**, not counting forks, as of December 24, 2026.
 
-Two older projects are public, and I'm the top contributor to both:
+With AI moving at this pace, I've found it's best to keep everything private and ship fast. I don't have to worry about bad code, mistakes, experiments, or even secrets showing up in public.
 
-- [Meteorite](https://github.com/oortcloud/meteorite), the original package manager for Meteor.js
-- [Atmosphere](https://github.com/oortcloud/atmosphere), the package registry that went with it
+The public repos you still see here are forks of ██████ other people's work, give or take a README.
 
-They're from 2012 and haven't been touched in years, so please don't start anything new with them.
-
-I work in TypeScript and React most days.
+Inquiries: [resume](https://mikebannister.vercel.app) or [X](https://x.com/possibilities)
